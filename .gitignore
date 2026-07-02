@@ -1,0 +1,16 @@
+# 이 프로젝트 폴더에서 대시보드와 무관한 것들 (Chrome 자동화, 로그, 개인 설정)
+.claude/
+.playwright-mcp/
+claude-config-pack-marketer-windows/
+scripts/
+*.png
+CLAUDE.md
+streamlit.log
+
+# 원본 마케팅 데이터 (비공개)
+data/
+
+# 로컬 상태/캐시
+state/
+__pycache__/
+*.pyc

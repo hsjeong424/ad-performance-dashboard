@@ -1,0 +1,68 @@
+# Light Blue Dashboard Theme
+[theme]
+base = "light"
+primaryColor = "#2563EB"             # Blue accent
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EFF6FF" # Very light blue
+codeBackgroundColor = "#EFF6FF"
+textColor = "#0F172A"                # Slate for readability
+linkColor = "#2563EB"
+borderColor = "#DBEAFE"
+codeTextColor = "#1E3A8A"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "8px"
+buttonRadius = "8px"
+
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 14
+baseFontWeight = 400
+codeFontSize = "13px"
+headingFontSizes = ["28px", "22px", "18px", "16px", "14px", "12px"]
+headingFontWeights = [700, 600, 600, 600, 500, 500]
+linkUnderline = false
+
+greenColor = "#16A34A"
+redColor = "#DC2626"
+yellowColor = "#D97706"
+orangeColor = "#EA580C"
+blueColor = "#2563EB"
+violetColor = "#7C3AED"
+grayColor = "#64748B"
+
+chartCategoricalColors = [
+    "#2563EB",
+    "#16A34A",
+    "#7C3AED",
+    "#DC2626",
+    "#D97706",
+    "#0891B2",
+    "#64748B",
+    "#EA580C",
+]
+
+chartSequentialColors = [
+    "#EFF6FF",
+    "#DBEAFE",
+    "#BFDBFE",
+    "#93C5FD",
+    "#60A5FA",
+    "#3B82F6",
+    "#2563EB",
+    "#1D4ED8",
+    "#1E40AF",
+    "#1E3A8A",
+]
+
+dataframeBorderColor = "#DBEAFE"
+dataframeHeaderBackgroundColor = "#EFF6FF"
+
+[theme.sidebar]
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#EFF6FF"
+codeBackgroundColor = "#EFF6FF"
+textColor = "#0F172A"
+borderColor = "#DBEAFE"
+primaryColor = "#2563EB"
